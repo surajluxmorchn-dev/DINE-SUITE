@@ -1,0 +1,11 @@
+/* Design tokens - glass theme (change colors here only) */
+:root {
+  --blue: #3b6cff; --purple: #8b5e3c; --cyan: #22c7e8; --pink: #ff5fa2; --orange: #ff9f43;
+  --green: #16c784; --red: #ff5a5f; --amber: #f5a524;
+  --ink: #1b2140; --mut: #6b7392; --line: rgba(120, 130, 190, .18);
+  --glass: rgba(255, 255, 255, .58); --glass-strong: rgba(255, 255, 255, .82); --glass-border: rgba(255, 255, 255, .9);
+  --shadow: 0 12px 40px rgba(139, 94, 60, .14); --shadow-sm: 0 4px 16px rgba(139, 94, 60, .10);
+  --grad: linear-gradient(135deg, #8b5e3c 0%, #b8893f 100%);
+  --grad-soft: linear-gradient(135deg, rgba(139,94,60,.12), rgba(184,137,63,.16));
+  --r: 20px; --r-sm: 12px;
+}

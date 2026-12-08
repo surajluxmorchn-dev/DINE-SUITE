@@ -1,0 +1,13 @@
+.order-card.focus { outline: 3px solid rgba(139, 94, 60, .5); }
+.steps { display: flex; gap: 4px; margin: 4px 0 12px; }
+.step { flex: 1; font-size: 11px; color: var(--mut); text-align: center; position: relative; padding-top: 14px; }
+.step i { position: absolute; top: 0; left: 0; right: 0; height: 5px; border-radius: 5px; background: rgba(120, 130, 190, .2); }
+.step.done { color: var(--ink); font-weight: 600; } .step.done i { background: var(--green); }
+.step small { display: block; font-weight: 400; color: var(--mut); min-height: 14px; }
+.iline { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; padding: 8px 0; border-bottom: 1px solid rgba(120, 130, 190, .12); font-size: 14px; }
+.iline small { color: var(--mut); }
+.inote { color: #8b5e3c; font-size: 12.5px; margin-top: 3px; }
+.ist { font-size: 11.5px; font-weight: 700; text-transform: capitalize; padding: 3px 9px; border-radius: 99px; background: #e9ebf5; color: #5a6180; }
+.ist.preparing { background: rgba(245,165,36,.18); color: #b26b00; } .ist.ready { background: rgba(22,199,132,.16); color: #0b8a5c; } .ist.served { background: rgba(139,94,60,.15); color: #6a30d6; }
+.hist { margin-top: 12px; padding: 10px 12px; background: rgba(139, 94, 60, .06); border-radius: 12px; font-size: 12.5px; display: grid; gap: 5px; }
+.hist small { color: var(--mut); }

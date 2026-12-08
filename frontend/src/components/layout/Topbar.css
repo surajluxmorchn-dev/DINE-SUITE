@@ -1,0 +1,318 @@
+.topbar-actions {
+  margin-left: auto;
+}
+
+.owner-dashboard-layout .topbar-actions {
+  width: auto;
+  margin-left: auto;
+}
+
+.topbar-profile {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.topbar-user.topbar-profile-trigger {
+  min-height: 44px;
+  gap: 10px;
+  padding: 4px 7px 4px 5px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: transparent;
+  color: #8b5e3c;
+  cursor: pointer;
+  transition: border-color 0.18s ease, background 0.18s ease;
+}
+
+.topbar-profile-trigger:hover,
+.topbar-profile-trigger.open {
+  border-color: #ece4da;
+  background: #faf7f2;
+}
+
+.topbar-profile-trigger:focus-visible {
+  outline: 2px solid rgba(139, 94, 60, 0.45);
+  outline-offset: 2px;
+}
+
+.topbar-avatar,
+.topbar-profile-avatar {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #8b5e3c, #c49a68);
+  color: #fffaf2;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2);
+}
+
+.topbar-avatar {
+  width: 35px;
+  height: 35px;
+  font-size: 12px;
+}
+
+.topbar-avatar[data-role="kitchen"],
+.topbar-profile-avatar[data-role="kitchen"] {
+  background: linear-gradient(135deg, #9a5b35, #d39a5b);
+}
+
+.topbar-avatar[data-role="owner"],
+.topbar-profile-avatar[data-role="owner"] {
+  background: linear-gradient(135deg, #27334a, #6078ad);
+}
+
+.topbar-avatar[data-role="manager"],
+.topbar-profile-avatar[data-role="manager"] {
+  background: linear-gradient(135deg, #536b4f, #91a77e);
+}
+
+.topbar-avatar[data-role="waiter"],
+.topbar-profile-avatar[data-role="waiter"] {
+  background: linear-gradient(135deg, #76543d, #b68d62);
+}
+
+.topbar-user-copy {
+  display: block;
+  min-width: 0;
+  text-align: left;
+}
+
+.topbar-user-copy strong,
+.topbar-user-copy > span {
+  display: block;
+}
+
+.topbar-user-copy strong {
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dinesuite-topbar .topbar-user > .topbar-profile-chevron {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+  color: #a39a91;
+  transition: transform 0.18s ease;
+}
+
+.topbar-profile-trigger.open .topbar-profile-chevron {
+  transform: rotate(180deg);
+}
+
+.topbar-profile-menu {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  z-index: 90;
+  width: min(340px, calc(100vw - 28px));
+  overflow: hidden;
+  border: 1px solid #e9e2d9;
+  border-radius: 18px;
+  background: #fffdfa;
+  color: #302820;
+  box-shadow: 0 22px 55px rgba(48, 32, 20, 0.18), 0 4px 14px rgba(48, 32, 20, 0.06);
+  animation: topbar-profile-in 0.16s ease-out both;
+}
+
+@keyframes topbar-profile-in {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.topbar-profile-head {
+  padding: 19px 19px 17px;
+  border-bottom: 1px solid #eee8df;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(196, 154, 104, 0.16), transparent 44%),
+    #fffdfa;
+}
+
+.topbar-profile-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.topbar-profile-avatar {
+  width: 48px;
+  height: 48px;
+  font-size: 16px;
+}
+
+.topbar-profile-identity > div {
+  min-width: 0;
+}
+
+.topbar-profile-identity strong {
+  display: block;
+  overflow: hidden;
+  color: #302820;
+  font-size: 15px;
+  font-weight: 800;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.topbar-role-badge {
+  display: inline-flex;
+  margin-top: 5px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: #f2e9dd;
+  color: #8b5e3c;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+}
+
+.topbar-role-badge[data-role="owner"] {
+  background: #e9edf7;
+  color: #536a9d;
+}
+
+.topbar-role-badge[data-role="manager"] {
+  background: #eaf0e5;
+  color: #5e7954;
+}
+
+.topbar-profile-details {
+  display: grid;
+  gap: 10px;
+  margin-top: 17px;
+}
+
+.topbar-profile-details > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  min-width: 0;
+  color: #a39a91;
+}
+
+.topbar-profile-details svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+}
+
+.topbar-profile-details span {
+  display: grid;
+  min-width: 0;
+  gap: 2px;
+  color: #9a9188;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.topbar-profile-details b {
+  overflow: hidden;
+  color: #51473e;
+  font-size: 12px;
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.topbar-profile-links {
+  display: grid;
+  gap: 3px;
+  padding: 7px;
+}
+
+.topbar-profile-links a,
+.topbar-profile-links button {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  padding: 10px 11px;
+  border: 0;
+  border-radius: 11px;
+  background: transparent;
+  color: #51473e;
+  font-family: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.topbar-profile-links a:hover,
+.topbar-profile-links button:hover {
+  background: #f6f1ea;
+  color: #302820;
+}
+
+.topbar-profile-links a:focus-visible,
+.topbar-profile-links button:focus-visible {
+  outline: 2px solid rgba(139, 94, 60, 0.4);
+  outline-offset: -2px;
+}
+
+.topbar-menu-icon {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 10px;
+  background: #f2ede6;
+  color: #8b735c;
+}
+
+.topbar-profile-links a > span:last-child,
+.topbar-profile-links button > span:last-child {
+  display: grid;
+  gap: 2px;
+}
+
+.topbar-profile-links b {
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.topbar-profile-links small {
+  color: #9a9188;
+  font-size: 10px;
+}
+
+.topbar-profile-links .topbar-profile-logout {
+  margin-top: 3px;
+  border-top: 1px solid #f0e9e1;
+  border-radius: 0 0 11px 11px;
+  color: #b35445;
+}
+
+.topbar-profile-logout .topbar-menu-icon {
+  background: #fbebe7;
+  color: #b35445;
+}
+
+.topbar-profile-logout small {
+  color: #b58b82;
+}
+
+@media (max-width: 560px) {
+  .topbar-user-copy {
+    display: none;
+  }
+
+  .topbar-user.topbar-profile-trigger {
+    gap: 5px;
+    padding-right: 4px;
+  }
+
+  .topbar-profile-menu {
+    top: calc(100% + 10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .topbar-profile-menu {
+    animation: none;
+  }
+}

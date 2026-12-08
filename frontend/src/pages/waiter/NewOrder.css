@@ -1,0 +1,44 @@
+.order-layout { display: grid; grid-template-columns: minmax(0, 1fr) 470px; gap: 22px; align-items: start; }
+.cart { position: sticky; top: 100px; }
+.menu-search { height: 58px; margin-bottom: 18px; padding: 0 20px !important; font-size: 21px; }
+.tabs { display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap; }
+.tab { min-width: 70px; height: 44px; padding: 8px 20px; border-radius: 99px; border: 1px solid var(--glass-border); background: var(--glass); color: var(--ink); font-size: 15px; font-weight: 500; }
+.tab.on { background: var(--grad); color: #fff; box-shadow: 0 6px 16px rgba(139, 94, 60,.3); }
+.menu { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.menu-item { position: relative; min-height: 232px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; padding: 20px 14px 16px; border-radius: 20px;
+  background: var(--glass); backdrop-filter: blur(16px); border: 1px solid var(--glass-border); box-shadow: var(--shadow-sm); }
+.menu-item.off { opacity: .55; }
+.menu-item b { margin-top: 2px; font-size: 16px; }
+.menu-item > span { margin-top: 2px; color: var(--mut); font-size: 20px; }
+.menu-item > span small { margin-top: 6px; color: #9a9a9a; font-size: 13px; }
+.emoji { height: 34px; display: grid; place-items: center; font-size: 36px; } .menu-item span { color: var(--mut); }
+.inc { position: absolute; top: 8px; right: 8px; background: var(--grad); color: #fff; min-width: 24px; height: 24px; border-radius: 99px; display: grid; place-items: center; font-size: 12px; font-weight: 700; }
+.addbtn { margin-top: auto; min-width: 92px; height: 44px; border: 0; border-radius: 99px; padding: 7px 18px; background: var(--grad); color: #fff; font-weight: 700; font-size: 16px; box-shadow: 0 5px 12px rgba(139, 94, 60,.3); }
+.unav { margin-top: auto; color: #d88a92; font-weight: 700; font-size: 14px; }
+.qty { display: flex; gap: 12px; align-items: center; }
+.qty button { width: 32px; height: 32px; border-radius: 50%; border: 0; background: var(--grad); color: #fff; font-size: 18px; box-shadow: 0 5px 12px rgba(139, 94, 60,.3); }
+.qty.sm { gap: 8px; } .qty.sm button { width: 26px; height: 26px; font-size: 15px; }
+.seg { display: grid; grid-template-columns: repeat(3, 1fr); background: rgba(120,130,190,.14); border-radius: 12px; padding: 5px; margin-bottom: 12px; }
+.seg button { height: 48px; border: 0; background: none; padding: 9px 0; border-radius: 9px; font-size: 16px; font-weight: 700; color: var(--mut); }
+.seg button.on { background: #fff; color: var(--ink); box-shadow: var(--shadow-sm); }
+.two { display: grid; grid-template-columns: 1.4fr 1fr; gap: 12px; }
+.cart .panel-head { margin-bottom: 18px; }
+.cart .panel-head h3 { font-size: 20px; }
+.cart .field label { font-size: 16px; }
+.cart .field input,
+.cart .field select,
+.cart .field textarea { min-height: 58px; font-size: 17px; }
+.cart .field textarea { min-height: 82px; }
+.cart .muted { font-size: 15px; }
+.lines { margin: 12px 0 4px; }
+.line { display: grid; grid-template-columns: 1fr auto auto; gap: 10px; align-items: start; padding: 10px 0; border-bottom: 1px solid rgba(120,130,190,.14); }
+.lt { display: flex; flex-direction: column; gap: 3px; min-width: 0; } .lt small { color: var(--mut); }
+.lp { min-width: 58px; text-align: right; }
+.notebtn { align-self: flex-start; border: 0; background: none; padding: 0; color: #8b5e3c; font-size: 12.5px; text-align: left; }
+.ninput { padding: 6px 10px !important; font-size: 13px; }
+.exist { background: rgba(139,94,60,.06); border-radius: 12px; padding: 6px 12px; margin: 10px 0; }
+.ist { font-size: 11.5px; font-weight: 700; text-transform: capitalize; } .ist.ready { color: var(--green); } .ist.preparing { color: var(--orange); } .ist.served { color: var(--purple); }
+.opts { display: flex; gap: 8px; flex-wrap: wrap; }
+.opt { padding: 8px 14px; border-radius: 99px; border: 1px solid var(--line); background: #fff; color: var(--ink); font-weight: 500; }
+.opt.on { background: var(--grad); color: #fff; border-color: transparent; }
+@media (max-width: 900px) { .order-layout { grid-template-columns: 1fr; } .cart { position: static; } }

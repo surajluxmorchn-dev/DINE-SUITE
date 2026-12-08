@@ -1,0 +1,18 @@
+/* Buttons, inputs, alerts - scoped to dashboard (.app) so login page stays untouched */
+.app .btn { background: var(--grad); color: #fff; border: 0; border-radius: 12px; padding: 11px 20px; font-weight: 600;
+  box-shadow: 0 8px 20px rgba(139, 94, 60, .30); transition: transform .15s, box-shadow .15s, filter .15s; }
+.app .btn:hover { transform: translateY(-1px); filter: brightness(1.06); }
+.app .btn:disabled { opacity: .6; transform: none; }
+.app .btn.full { width: 100%; margin-top: 14px; }
+.app .btn.sm { padding: 6px 14px; border-radius: 10px; box-shadow: none; }
+.app .btn.ghost { background: rgba(255, 255, 255, .7); color: var(--ink); border: 1px solid var(--glass-border); box-shadow: var(--shadow-sm); }
+.app .field { margin-bottom: 6px; }
+.app .field label { display: block; font-size: 13px; font-weight: 600; margin: 12px 0 6px; color: var(--ink); }
+.app input, .app select { width: 100%; padding: 11px 14px; border: 1px solid var(--glass-border); border-radius: 12px; font: inherit; color: var(--ink);
+  background: rgba(255, 255, 255, .75); box-shadow: inset 0 1px 3px rgba(99, 102, 241, .08); }
+.app input:focus, .app select:focus { outline: 2px solid rgba(139, 94, 60, .45); outline-offset: 0; background: #fff; }
+.app input.bad { border-color: var(--red); }
+.app input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--purple); }
+.app .err { color: var(--red); font-size: 12.5px; min-height: 16px; margin-top: 3px; }
+.app .alert { background: rgba(255, 90, 95, .12); color: #c0262b; padding: 10px 14px; border-radius: 12px; margin-top: 12px; font-size: 14px; border: 1px solid rgba(255, 90, 95, .25); }
+.app .alert.ok { background: rgba(22, 199, 132, .14); color: #0b8a5c; border-color: rgba(22, 199, 132, .3); }
